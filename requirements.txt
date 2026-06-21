@@ -1,0 +1,9 @@
+langgraph
+langchain
+google-generativeai
+duckduckgo-search
+fastapi
+uvicorn
+streamlit
+python-dotenv
+pydantic
