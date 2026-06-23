@@ -2,6 +2,8 @@ from agents.research_agent import research_agent
 
 print("RESEARCH AGENT STARTED")
 
-result = research_agent("Tesla India")
+query = input("Enter research topic: ")
+
+result = research_agent(query)
 
 print(result)

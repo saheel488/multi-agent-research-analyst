@@ -1,0 +1,130 @@
+# 🤖 Multi-Agent Research Analyst
+
+An AI-powered research platform built using **LangGraph, Gemini AI, Streamlit, and Python**.
+
+The system orchestrates multiple specialized AI agents to generate comprehensive research reports from a single user query.
+
+## 🚀 Features
+
+* 🔍 Research Agent
+* 📰 News Agent
+* 💰 Finance Agent
+* ✍️ Writer Agent
+* 🤖 LangGraph Orchestration
+* ⚡ Parallel Agent Execution
+* 📄 PDF Report Export
+* 📊 Execution Time Tracking
+* 🎯 Interactive Streamlit Dashboard
+
+---
+
+## 🏗️ Architecture
+
+User Query
+↓
+LangGraph Orchestrator
+↓
+├── Research Agent
+├── News Agent
+├── Finance Agent
+↓
+Writer Agent
+↓
+Final Report + PDF Export
+
+---
+
+## 🛠️ Tech Stack
+
+* Python
+* LangGraph
+* Google Gemini
+* Streamlit
+* ReportLab
+* DuckDuckGo Search
+* Concurrent Futures
+
+---
+
+## 📂 Project Structure
+
+multi-agent-research-analyst/
+
+├── agents/
+
+│ ├── research_agent.py
+
+│ ├── news_agent.py
+
+│ ├── finance_agent.py
+
+│ ├── supervisor_agent.py
+
+│ └── gemini_client.py
+
+├── graph/
+
+│ └── workflow.py
+
+├── tools/
+
+│ └── search.py
+
+├── tests/
+
+├── streamlit_app.py
+
+├── requirements.txt
+
+└── README.md
+
+---
+
+## ⚙️ Installation
+
+```bash
+git clone https://github.com/saheel488/multi-agent-research-analyst.git
+
+cd multi-agent-research-analyst
+
+pip install -r requirements.txt
+```
+
+Create a `.env` file:
+
+```env
+GOOGLE_API_KEY=YOUR_API_KEY
+```
+
+---
+
+## ▶️ Run Application
+
+```bash
+streamlit run streamlit_app.py
+```
+
+---
+
+## 📸 Screenshots
+
+Add Streamlit dashboard screenshots here.
+
+---
+
+## 🔮 Future Improvements
+
+* Real-time agent status tracking
+* Web search enhancements
+* Multi-model support
+* Agent memory
+* Report history
+* Cloud deployment
+
+---
+
+## 👨‍💻 Author
+
+Saheel Mansuri
+
+Generative AI Engineer | LangGraph | LLMs | Agentic AI

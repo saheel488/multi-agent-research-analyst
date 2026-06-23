@@ -2,6 +2,8 @@ from agents.finance_agent import finance_agent
 
 print("FINANCE AGENT STARTED")
 
-result = finance_agent("Tesla")
+company = input("Enter company name: ")
+
+result = finance_agent(company)
 
 print(result)

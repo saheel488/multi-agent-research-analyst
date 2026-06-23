@@ -2,9 +2,9 @@ from tools.search import search_web
 
 print("TEST FILE STARTED")
 
-results = search_web(
-    "Latest Tesla India news"
-)
+query = input("Enter your search query: ")
+
+results = search_web(query)
 
 for item in results:
     print(item)
