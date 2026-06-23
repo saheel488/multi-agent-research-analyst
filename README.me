@@ -1,3 +1,8 @@
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![LangGraph](https://img.shields.io/badge/LangGraph-Agentic_AI-green)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
+![Gemini](https://img.shields.io/badge/Gemini-LLM-orange)
+
 # 🤖 Multi-Agent Research Analyst
 
 An AI-powered research platform built using **LangGraph, Gemini AI, Streamlit, and Python**.
@@ -18,21 +23,26 @@ The system orchestrates multiple specialized AI agents to generate comprehensive
 
 ---
 
-## 🏗️ Architecture
+## 🏗️ Architecture Diagram
 
-User Query
-↓
-LangGraph Orchestrator
-↓
-├── Research Agent
-├── News Agent
-├── Finance Agent
-↓
-Writer Agent
-↓
-Final Report + PDF Export
-
----
+```text
+                User Query
+                     │
+                     ▼
+         LangGraph Orchestrator
+                     │
+      ┌──────────────┼──────────────┐
+      ▼              ▼              ▼
+ Research Agent   News Agent   Finance Agent
+      │              │              │
+      └──────────────┼──────────────┘
+                     ▼
+               Writer Agent
+                     ▼
+                PDF Report
+                     ▼
+               Streamlit UI
+```
 
 ## 🛠️ Tech Stack
 
@@ -128,3 +138,4 @@ Add Streamlit dashboard screenshots here.
 Saheel Mansuri
 
 Generative AI Engineer | LangGraph | LLMs | Agentic AI
+
